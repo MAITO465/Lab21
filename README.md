@@ -1,4 +1,5 @@
 # Lab21 - Android Sensors & Activity Recognition 🤖
+>### Auteur : AIT OURAJLI MOHAMED
 
 Bienvenue dans le dépôt du **Lab21** ! Ce projet Android avancé démontre comment exploiter pleinement le `SensorManager` et les capacités matérielles d'un smartphone moderne.
 
