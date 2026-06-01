@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/menu_sensors" android:title="Capteurs Disponibles" />
+        <item android:id="@+id/menu_temperature" android:title="Température Ambiante" />
+        <item android:id="@+id/menu_humidity" android:title="Humidité Relative" />
+        <item android:id="@+id/menu_proximity" android:title="Capteur de Proximité" />
+        <item android:id="@+id/menu_magnetic" android:title="Champ Magnétique" />
+        <item android:id="@+id/menu_accelerometer" android:title="Accéléromètre" />
+        <item android:id="@+id/menu_gravity" android:title="Gravité" />
+        <item android:id="@+id/menu_gyroscope" android:title="Gyroscope" />
+        <item android:id="@+id/menu_compass" android:title="Boussole Numérique" />
+        <item android:id="@+id/menu_steps" android:title="Compteur de Pas" />
+        <item android:id="@+id/menu_activity" android:title="Reconnaissance d'Activité" />
+    </group>
+</menu>
